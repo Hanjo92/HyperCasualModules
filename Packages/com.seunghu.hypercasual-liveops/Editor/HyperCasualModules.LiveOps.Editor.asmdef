@@ -1,0 +1,19 @@
+{
+  "name": "HyperCasualModules.LiveOps.Editor",
+  "rootNamespace": "HyperCasualModules.LiveOps.Editor",
+  "references": [
+    "HyperCasualModules.Shared",
+    "HyperCasualModules.Core",
+    "HyperCasualModules.Meta",
+    "HyperCasualModules.LiveOps"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

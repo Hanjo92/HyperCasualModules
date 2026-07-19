@@ -1,0 +1,18 @@
+{
+  "name": "HyperCasualModules.Gameplay",
+  "rootNamespace": "HyperCasualModules.Gameplay",
+  "references": [
+    "HyperCasualModules.Shared",
+    "HyperCasualModules.Core",
+    "HyperCasualModules.Meta"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "com.unity.test-framework": "1.7.0"
+  },
+  "testables": [
+    "com.seunghu.hypercasual-modules",
+    "com.seunghu.hypercasual-liveops",
+    "com.seunghu.hypercasual-gameplay"
+  ]
+}

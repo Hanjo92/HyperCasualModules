@@ -1,0 +1,54 @@
+{
+  "dependencies": {
+    "com.seunghu.hypercasual-gameplay": {
+      "version": "file:com.seunghu.hypercasual-gameplay",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.seunghu.hypercasual-modules": "0.1.0"
+      }
+    },
+    "com.seunghu.hypercasual-liveops": {
+      "version": "file:com.seunghu.hypercasual-liveops",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.seunghu.hypercasual-modules": "0.1.0"
+      }
+    },
+    "com.seunghu.hypercasual-modules": {
+      "version": "file:com.seunghu.hypercasual-modules",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
+    "com.unity.ext.nunit": {
+      "version": "2.1.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.test-framework": {
+      "version": "1.7.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.ext.nunit": "2.1.0",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "com.unity.modules.imgui": {
+      "version": "1.0.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.jsonserialize": {
+      "version": "1.0.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {}
+    }
+  }
+}

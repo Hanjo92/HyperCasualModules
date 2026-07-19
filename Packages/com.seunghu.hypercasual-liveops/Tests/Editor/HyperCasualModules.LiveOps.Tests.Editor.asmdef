@@ -1,0 +1,20 @@
+{
+  "name": "HyperCasualModules.LiveOps.Tests.Editor",
+  "rootNamespace": "HyperCasualModules.LiveOps.Tests",
+  "references": [
+    "HyperCasualModules.Shared",
+    "HyperCasualModules.Core",
+    "HyperCasualModules.Meta",
+    "HyperCasualModules.LiveOps"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

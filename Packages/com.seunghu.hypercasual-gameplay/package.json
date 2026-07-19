@@ -1,0 +1,15 @@
+{
+  "name": "com.seunghu.hypercasual-gameplay",
+  "version": "0.1.0",
+  "displayName": "Hyper Casual Gameplay",
+  "description": "Reusable puzzle gameplay logic for Unity hyper/hybrid-casual games.",
+  "unity": "6000.5",
+  "license": "MIT",
+  "dependencies": {
+    "com.seunghu.hypercasual-modules": "0.1.0"
+  },
+  "author": {
+    "name": "Seunghu Song"
+  },
+  "keywords": ["puzzle", "block", "sort", "sudoku", "minesweeper"]
+}

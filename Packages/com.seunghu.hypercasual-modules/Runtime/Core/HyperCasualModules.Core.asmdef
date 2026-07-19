@@ -1,0 +1,14 @@
+{
+  "name": "HyperCasualModules.Core",
+  "rootNamespace": "HyperCasualModules.Core",
+  "references": ["HyperCasualModules.Shared"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

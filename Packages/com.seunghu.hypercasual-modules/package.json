@@ -1,0 +1,24 @@
+{
+  "name": "com.seunghu.hypercasual-modules",
+  "version": "0.1.0",
+  "displayName": "Hyper Casual Modules",
+  "description": "Reusable Unity modules for hyper/hybrid-casual games.",
+  "unity": "6000.5",
+  "license": "MIT",
+  "author": {
+    "name": "Seunghu Song"
+  },
+  "keywords": [
+    "hyper-casual",
+    "hybrid-casual",
+    "meta",
+    "monetization"
+  ],
+  "samples": [
+    {
+      "displayName": "Game Template",
+      "description": "Starter integration layout for a new game.",
+      "path": "Samples~/GameTemplate"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "HyperCasualModules.Editor",
+  "rootNamespace": "HyperCasualModules.Editor",
+  "references": [
+    "HyperCasualModules.Shared",
+    "HyperCasualModules.Core",
+    "HyperCasualModules.Meta",
+    "HyperCasualModules.Monetization",
+    "HyperCasualModules.Data",
+    "HyperCasualModules.Platform"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
