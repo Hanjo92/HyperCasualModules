@@ -26,9 +26,9 @@ LiveOps 패키지는 해당 기능에 기간, 원격 데이터, 사용자 세그
 ## 외부 제공자 분리 예시
 
 ```text
-com.seunghu.hypercasual-liveops.firebase
-com.seunghu.hypercasual-liveops.ugs
-com.seunghu.hypercasual-liveops.playfab
+com.hanjo92.hypercasual-liveops.firebase
+com.hanjo92.hypercasual-liveops.ugs
+com.hanjo92.hypercasual-liveops.playfab
 ```
 
 외부 제공자 패키지는 LiveOps 인터페이스를 구현하며, 게임은 필요한 제공자만 선택적으로 설치합니다.

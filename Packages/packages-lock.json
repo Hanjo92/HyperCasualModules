@@ -1,23 +1,23 @@
 {
   "dependencies": {
-    "com.seunghu.hypercasual-gameplay": {
-      "version": "file:com.seunghu.hypercasual-gameplay",
+    "com.hanjo92.hypercasual-gameplay": {
+      "version": "file:com.hanjo92.hypercasual-gameplay",
       "depth": 0,
       "source": "embedded",
       "dependencies": {
-        "com.seunghu.hypercasual-modules": "0.1.0"
+        "com.hanjo92.hypercasual-modules": "0.1.0"
       }
     },
-    "com.seunghu.hypercasual-liveops": {
-      "version": "file:com.seunghu.hypercasual-liveops",
+    "com.hanjo92.hypercasual-liveops": {
+      "version": "file:com.hanjo92.hypercasual-liveops",
       "depth": 0,
       "source": "embedded",
       "dependencies": {
-        "com.seunghu.hypercasual-modules": "0.1.0"
+        "com.hanjo92.hypercasual-modules": "0.1.0"
       }
     },
-    "com.seunghu.hypercasual-modules": {
-      "version": "file:com.seunghu.hypercasual-modules",
+    "com.hanjo92.hypercasual-modules": {
+      "version": "file:com.hanjo92.hypercasual-modules",
       "depth": 0,
       "source": "embedded",
       "dependencies": {}

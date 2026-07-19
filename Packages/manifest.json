@@ -3,8 +3,8 @@
     "com.unity.test-framework": "1.7.0"
   },
   "testables": [
-    "com.seunghu.hypercasual-modules",
-    "com.seunghu.hypercasual-liveops",
-    "com.seunghu.hypercasual-gameplay"
+    "com.hanjo92.hypercasual-modules",
+    "com.hanjo92.hypercasual-liveops",
+    "com.hanjo92.hypercasual-gameplay"
   ]
 }

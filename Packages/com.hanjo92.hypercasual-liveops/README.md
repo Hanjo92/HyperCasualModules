@@ -4,7 +4,7 @@ Unity 하이퍼/하이브리드 캐주얼 게임용 LiveOps UPM 패키지입니�
 
 ## 패키지 ID
 
-`com.seunghu.hypercasual-liveops`
+`com.hanjo92.hypercasual-liveops`
 
 ## 구현된 모듈
 
@@ -17,7 +17,7 @@ Unity 하이퍼/하이브리드 캐주얼 게임용 LiveOps UPM 패키지입니�
 
 ## 의존성
 
-- `com.seunghu.hypercasual-modules` `0.1.0`
+- `com.hanjo92.hypercasual-modules` `0.1.0`
 - `HyperCasualModules.Shared`
 - `HyperCasualModules.Core`
 - `HyperCasualModules.Meta`

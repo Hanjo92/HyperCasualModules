@@ -1,12 +1,12 @@
 {
-  "name": "com.seunghu.hypercasual-liveops",
+  "name": "com.hanjo92.hypercasual-liveops",
   "version": "0.2.0",
   "displayName": "Hyper Casual LiveOps",
   "description": "Reusable LiveOps systems for Unity hyper/hybrid-casual games.",
   "unity": "6000.5",
   "license": "MIT",
   "dependencies": {
-    "com.seunghu.hypercasual-modules": "0.1.0"
+    "com.hanjo92.hypercasual-modules": "0.1.0"
   },
   "author": {
     "name": "Seunghu Song"
